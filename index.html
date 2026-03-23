@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App Interactiva</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Herramientas 🔧</h1>
+
+  <div class="container">
+
+    <section class="card">
+      <h2>Lista de Tareas</h2>
+      
+      <input type="text" id="tareaInput" placeholder="Escribe una tarea">
+      <button onclick="agregarTarea()">Agregar</button>
+      <button onclick="borrarTodo()">Borrar todo</button>
+
+      <ul id="listaTareas"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Calculadora</h2>
+
+      <input type="number" id="num1" placeholder="Número 1">
+      <input type="number" id="num2" placeholder="Número 2">
+
+      <button onclick="calcular('+')">+</button>
+      <button onclick="calcular('-')">-</button>
+      <button onclick="calcular('*')">*</button>
+      <button onclick="calcular('/')">/</button>
+
+      <p>Resultado: <span id="resultado">0</span></p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
